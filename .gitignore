@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Don't check auto-generated stuff into git
+build
+node_modules
+
+# Cruft
+.DS_Store
+npm-debug.log
+.idea
